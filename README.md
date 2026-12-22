@@ -1,19 +1,103 @@
 <h1 align="center">TELAPOS</h1>
 <p align="center">Скрипты для Roblox • by @gestrad</p>
 
-## Моя фабрика оперативной памяти
+## Как запустить
 
-Автофарм с меню: покупка плит, сотрудники, грузовики, порт и аэропорт, сбор дождя, награды, перерождение.
+1. Зайди в игру и подключи экзекутор.
+2. Скопируй строку своей игры из списка ниже и нажми Execute.
+3. Меню открывается и скрывается клавишей из описания.
+
+Скрипты делались и проверялись на экзекуторе Real.
+
+## Список
+
+### Моя фабрика оперативной памяти
+
+Автофарм: плиты, сотрудники, грузовики, порт и аэропорт, дождь, награды. Меню: **правый Shift**.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/ramfactory.lua"))()
 ```
 
-1. Зайди в игру и подключи экзекутор.
-2. Вставь строку выше и нажми Execute.
-3. Меню открывается и скрывается на правый Shift.
+### Defeat Anime RNG
 
-Проверено на экзекуторе Real.
+Автофарм: роллы, прокачка, продажа, рейды, награды. Меню: **Home**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/defeatanimerng.lua"))()
+```
+
+### Сломай двери
+
+Автоигра за людей: комната, двери, ремонт, подарки. Меню: **Home**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/breakdoors.lua"))()
+```
+
+### Военный магнат
+
+Автофарм базы, точки захвата, полёт, камера. Меню: **Home**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/militarytycoon.lua"))()
+```
+
+### Постройте интернет-кафе
+
+Помощник: касса, прокачка, коды, телепорт по залу. Меню: **правый Shift**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/internetcafe.lua"))()
+```
+
+### Создайте ИИ
+
+Помощник: закупка, стойки, проводка, запуск серверов. Меню: **правый Shift**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/createai.lua"))()
+```
+
+### FNAF: Eternal Nights
+
+Подсветка, бег, телепорт к игрокам, предметы. Меню: **правый Shift**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/fnaf.lua"))()
+```
+
+### Don't Trust Your Friends
+
+Подсветка, сбор вещей в лифт, выносливость. Меню: **правый Shift**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/donttrustfriends.lua"))()
+```
+
+### Рагдолл Engine
+
+Движение, эмоции, анти-рэгдолл, игроки. Меню: **правый Shift**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/ragdollengine.lua"))()
+```
+
+### Lost Front
+
+Подсветка и прицеливание, меню настроек. Меню: **Home**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/lostfront.lua"))()
+```
+
+### Voxel Wars
+
+Подсветка и меню настроек. Меню: **Home**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/voxelwars.lua"))()
+```
 
 ---
 
