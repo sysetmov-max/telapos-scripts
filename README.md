@@ -7,7 +7,7 @@
 2. Скопируй строку своей игры из списка ниже и нажми Execute.
 3. Меню открывается и скрывается клавишей из описания.
 
-Скрипты делались и проверялись на экзекуторе Real.
+Скрипты сделаны под экзекутор Real.
 
 ## Список
 
@@ -61,7 +61,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-
 
 ### FNAF: Eternal Nights
 
-Подсветка, бег, телепорт к игрокам, предметы. Меню: **правый Shift**.
+Подсветка, бег без усталости, телепорт к игрокам. Меню: **правый Shift**.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/fnaf.lua"))()
