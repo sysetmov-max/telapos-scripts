@@ -99,6 +99,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/voxelwars.lua"))()
 ```
 
+### FPS Airdrop Arena
+
+Подсветка игроков и лута, прицеливание, полёт, кейсы, список оружия. Меню: **Home**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/airdroparena.lua"))()
+```
+
 ---
 
 Неофициальный проект, не связан с Roblox Corporation и авторами игр.
