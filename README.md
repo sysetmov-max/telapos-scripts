@@ -115,6 +115,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/nightshift.lua"))()
 ```
 
+### Last Warzone
+
+Автопилот забегов, отряд без потерь, урон x5, прокачка за монеты. Меню: **правый Shift**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/lastwarzone.lua"))()
+```
+
 ---
 
 Неофициальный проект, не связан с Roblox Corporation и авторами игр.
