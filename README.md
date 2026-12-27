@@ -101,7 +101,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-
 
 ### FPS Airdrop Arena
 
-Подсветка игроков и лута, прицеливание, полёт, кейсы, список оружия. Меню: **Home**.
+Автофарм волн зомби, подсветка игроков и лута, прицеливание, полёт, кейсы, список оружия. Меню: **Home**.
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/airdroparena.lua"))()
