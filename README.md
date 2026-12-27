@@ -123,6 +123,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/lastwarzone.lua"))()
 ```
 
+### Order Food Tycoon
+
+Автопилот магната: коробки, стол, умные покупки, ребёрт, подарки, обби и питомцы. Меню: **правый Shift**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/orderfood.lua"))()
+```
+
 ---
 
 Неофициальный проект, не связан с Roblox Corporation и авторами игр.
