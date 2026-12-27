@@ -107,6 +107,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-
 loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/airdroparena.lua"))()
 ```
 
+### Ночная смена
+
+Автопродажа, прогон аномалий ставней, подсказки, проход сквозь стены, спидхак. Меню: **Home**.
+
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sysetmov-max/telapos-scripts/main/nightshift.lua"))()
+```
+
 ---
 
 Неофициальный проект, не связан с Roblox Corporation и авторами игр.
